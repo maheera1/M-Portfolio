@@ -1,0 +1,51 @@
+MAHEERA ASHFAQ
+Software Engineer
+92 306 8966293maheeraashfaq648@gmail.comhttps://www.linkedin.com/in/maheeraashfaq/Portfolio
+Islamabad, Pakistan
+SUMMARY
+Software Engineering student from FASTNUCES with hands-on experience in full-stack development, artificial intelligence, DevOps, and software 
+design. Skilled in building scalable applications, streamlining deployments, and creating innovative, user-focused solutions. Passionate about learning 
+new technologies and delivering high-quality software.
+SKILLS
+PythonCReactJavaNode.jsHTMLJavaScriptTailwind CSSDockerCI/CD PipelinesGit
+GithubASP.NETFigmaAdobe IllustratorAdobe PhotoshopJava-FXjQueryPostmanMongoDB
+Agile Methodologies
+EXPERIENCE
+Freelance Online Tutor
+Preply
+07/2025  Present 
+Delivered personalized 1-on-1 lessons to international students via online platforms.
+Designed and organized lesson materials using digital tools such as Google Docs and interactive whiteboards.
+Managed scheduling, lesson planning, and client communication independently.
+Business Development Manager Intern
+Inventiosoft
+06/2024  08/2024 
+Sourced potential projects on Upwork and submitted tailored proposals to meet client needs.
+Secured a $100K project through effective bidding and client communication.
+Gained hands-on experience in proposal writing, lead generation, and basic project scoping.
+EDUCATION
+Bachelor of Science in Software Engineering
+National University of Computing and Emerging Sciences
+08/2021  Present Islamabad
+A-Levels
+Lahore Grammar School
+08/2019  06/2021 Islamabad
+PROJECTS
+Ai-Driven 2D floor plan generator (GAN, VAE, GNN, Next.js, Python, PyTorch, Flask)
+Built an AI-powered system with a chatbot that generates 2D floor plans from natural-language prompts, integrating Google Maps and weather data 
+for context-aware designs.
+Brain Box – A Collaborative Learning Hub (Full Stack)
+Developed a role-based education platform with admin, teacher, and student panels, integrating Google Drive, Zoom, and YouTube for seamless 
+collaboration and enhanced learning experiences.
+Paw-Print Ai (Python, Flask)
+Developed a supervised deep learning model for dog breed classification using transfer learning with pre-trained CNNs. Optimized accuracy and 
+generalization across diverse image datasets through fine-tuning and evaluation.
+Weather Dashboard (HTML, CSS, JavaScript, Chart.js, Open Weather API)
+Built a web-based dashboard providing real-time weather data, 5-day forecasts, and interactive charts (bar, doughnut, line). Features temperature 
+sorting, rainy-day highlights, and a generative chatbot for weather-related queries.
+VOLUNTEERING
+Board Member & Graphic Designer
+Share and care Foundation
+07/2024  Present 
+Contribute to strategic decision-making, fundraising, and advocacy while designing impactful digital and print materials to promote campaigns and 
+events.
